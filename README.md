@@ -92,11 +92,11 @@ Citations and a reading list live at [blog.victorbona.dev/research](https://blog
 <img src="assets/h-writing.svg" alt="$ tail -n 5 /var/log/writing">
 
 <!-- writing:start -->
+- `2026-12-02` [Little&apos;s Law for Workers and Queues: Size by Math, Group by SLA](https://blog.victorbona.dev/blog/littles-law-for-workers-and-queues)
 - `2026-12-01` [Nothing Is Updated: Designing an Append-Only Digital Twin](https://blog.victorbona.dev/blog/nothing-is-updated-an-append-only-digital-twin)
 - `2026-11-30` [Jobs that run on their own: an outbox, a queue and Little&apos;s law](https://blog.victorbona.dev/blog/jobs-run-on-their-own)
 - `2026-11-23` [What Postgres Cannot See at Plan Time: One Query, Four Slow Reads](https://blog.victorbona.dev/blog/what-postgres-cannot-see-at-plan-time)
 - `2026-11-10` [Benchmarks in the Age of Agents: The Memory-Bandwidth Sanity Check](https://blog.victorbona.dev/blog/benchmarks-in-the-age-of-agents-the-memory-bandwidth-sanity-check)
-- `2026-10-29` [io_uring vs epoll, Measured: What Completion I/O Actually Buys an HTTP Server](https://blog.victorbona.dev/blog/io-uring-vs-epoll-measured)
 <!-- writing:end -->
 
 <sub>Refreshed daily from the [RSS feed](https://blog.victorbona.dev/rss). Everything else, including a 150-note engineering compendium, is on [the blog](https://blog.victorbona.dev).</sub>
